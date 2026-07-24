@@ -11,7 +11,6 @@ Parkinson.
 - React 19
 - Next.js 16
 - TypeScript
-- Vite e Vinext
 - CSS responsivo
 
 ## Executar localmente
@@ -30,9 +29,14 @@ Depois, abra o endereço exibido pelo terminal.
 ```bash
 npm run dev      # ambiente de desenvolvimento
 npm run build    # build de produção
-npm test         # build e testes
 npm run lint     # análise estática
 ```
+
+## Deploy na Vercel
+
+O projeto usa a estrutura padrão do Next.js e pode ser importado diretamente
+pela Vercel. Selecione o repositório no painel, mantenha o preset `Next.js` e
+clique em `Deploy`. Cada atualização da branch `main` gera um novo deploy.
 
 ## Conteúdo
 

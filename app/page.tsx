@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { portfolio } from "./data/portfolio";
 
 const ArrowUpRight = () => <span aria-hidden="true">↗</span>;
@@ -77,10 +78,13 @@ export default function Home() {
           <div className="orbit orbit-two" />
           <article className="profile-card">
             <div className="profile-photo-frame">
-              <img
+              <Image
                 className="profile-photo"
                 src={profile.photo}
                 alt="Marllon Vinícius"
+                width={786}
+                height={785}
+                priority
               />
               <span className="card-index">PORTFÓLIO / 2026</span>
             </div>

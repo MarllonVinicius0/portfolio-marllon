@@ -7,8 +7,8 @@
 
 ## Como abrir e executar
 
-1. Extraia o ZIP.
-2. Abra a pasta `portfolio-marllon-vscode` no VS Code.
+1. Clone o repositório.
+2. Abra a pasta `portfolio-marllon` no VS Code.
 3. Abra o terminal integrado do VS Code.
 4. Instale as dependências:
 
@@ -33,6 +33,11 @@
 - `public/cv-marllon-vinicius.pdf`: currículo disponibilizado no site.
 
 O arquivo `app/data/portfolio.ts` concentra a maior parte do conteúdo. Para atualizações simples, normalmente não é necessário alterar o layout.
+
+## Publicação
+
+O projeto está preparado para deploy na Vercel usando o preset padrão do
+Next.js.
 
 ## Gerar a versão de produção
 

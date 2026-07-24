@@ -16,9 +16,6 @@ export const metadata: Metadata = {
   title: "Marllon Vinícius | Desenvolvedor de Software",
   description:
     "Portfólio de Marllon Vinícius: projetos de desenvolvimento, experiência front-end e pesquisa em Engenharia de Software.",
-  other: {
-    "codex-preview": "development",
-  },
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
