@@ -6,12 +6,14 @@ const ArrowUpRight = () => <span aria-hidden="true">↗</span>;
 export default function Home() {
   const {
     profile,
+    focus,
     projects,
     github,
     experience,
     strengths,
     technologies,
     education,
+    learning,
     languages,
     contact,
   } = portfolio;
@@ -25,6 +27,7 @@ export default function Home() {
         </a>
 
         <nav className="main-nav" aria-label="Navegação principal">
+          <a href="#atuacao">Atuação</a>
           <a href="#projetos">Projetos</a>
           <a href="#github">GitHub</a>
           <a href="#experiencia">Experiência</a>
@@ -42,7 +45,7 @@ export default function Home() {
             <span className="status-dot" /> {profile.availability}
           </p>
           <h1>
-            Construo produtos digitais com <em>propósito.</em>
+            Construo produtos digitais que <em>resolvem problemas.</em>
           </h1>
           <p className="hero-text">{profile.introduction}</p>
 
@@ -86,11 +89,11 @@ export default function Home() {
                 height={785}
                 priority
               />
-              <span className="card-index">PORTFÓLIO / 2026</span>
+              <span className="card-index">PORTFÓLIO PROFISSIONAL</span>
             </div>
             <div className="profile-card-copy">
               <span>Engenharia de Software</span>
-              <h2>Pesquisa, código e experiência do usuário.</h2>
+              <h2>Software, dados e experiência do usuário.</h2>
             </div>
             <div className="profile-card-footer">
               <span>UFC • Campus Russas</span>
@@ -102,7 +105,7 @@ export default function Home() {
             <span className="note-icon">01</span>
             <span>
               <small>Pesquisa em destaque</small>
-              <strong>TCC • Parkinson + Gamificação</strong>
+              <strong>TCC • Parkinson + Gamificação · Nota 10</strong>
             </span>
           </div>
 
@@ -113,6 +116,27 @@ export default function Home() {
               <strong>Next.js • React • TypeScript</strong>
             </span>
           </div>
+        </div>
+      </section>
+
+      <section className="focus-section" id="atuacao" aria-labelledby="focus-title">
+        <div className="section-heading focus-heading">
+          <div>
+            <p className="section-kicker">Áreas de atuação</p>
+            <h2 id="focus-title">Tecnologia a serviço de problemas reais.</h2>
+          </div>
+          <p>Minha base em desenvolvimento web se conecta a dados, automação e visão de produto. Busco contribuir em equipes que valorizam a evolução técnica e o impacto para o usuário.</p>
+        </div>
+        <div className="focus-grid">
+          {focus.map((area) => (
+            <article className="focus-card" key={area.title}>
+              <h3>{area.title}</h3>
+              <p>{area.description}</p>
+              <ul className="light-tag-list" aria-label={`Competências relacionadas a ${area.title}`}>
+                {area.tags.map((tag) => <li key={tag}>{tag}</li>)}
+              </ul>
+            </article>
+          ))}
         </div>
       </section>
 
@@ -141,7 +165,17 @@ export default function Home() {
                   <p className="project-overline">{project.overline}</p>
                   <h3>{project.title}</h3>
                 </div>
-                <p>{project.description}</p>
+                <div className="project-details">
+                  <p>{project.description}</p>
+                  <ul className="project-highlights">
+                    {project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+                  </ul>
+                  {project.demoUrl && (
+                    <a className="project-demo-link" href={project.demoUrl} target="_blank" rel="noreferrer">
+                      Visitar site publicado <ArrowUpRight />
+                    </a>
+                  )}
+                </div>
               </div>
               <ul className="tag-list" aria-label={`Tecnologias de ${project.title}`}>
                 {project.tags.map((tag) => (
@@ -241,9 +275,10 @@ export default function Home() {
               <p className="about-kicker">Sobre mim</p>
               <h3>Curiosidade para aprender. Disciplina para entregar.</h3>
               <p>
-                Sou estudante de Engenharia de Software na Universidade Federal
-                do Ceará. Gosto de compreender o problema antes de abrir o editor
-                e de construir soluções que façam sentido para quem vai usá-las.
+                Minha formação em Engenharia de Software na Universidade Federal
+                do Ceará combina prática de desenvolvimento, pesquisa e colaboração.
+                Gosto de compreender o problema antes de abrir o editor, organizar processos
+                e construir soluções que façam sentido para quem vai usá-las.
               </p>
             </div>
 
@@ -262,6 +297,13 @@ export default function Home() {
                 {technologies.map((technology) => (
                   <li key={technology}>{technology}</li>
                 ))}
+              </ul>
+            </div>
+
+            <div className="strengths-block technology-block">
+              <span>Áreas de aprofundamento</span>
+              <ul>
+                {learning.map((area) => <li key={area}>{area}</li>)}
               </ul>
             </div>
 
@@ -289,8 +331,9 @@ export default function Home() {
           </div>
           <div className="contact-side">
             <p>
-              Estou aberto a oportunidades para contribuir, aprender e evoluir
-              em produtos digitais com impacto real.
+              Busco oportunidades júnior e trainee em desenvolvimento de software,
+              dados e automação. Estou aberto ao trabalho remoto e a oportunidades
+              presenciais ou híbridas mediante alinhamento de localização.
             </p>
             <div className="contact-actions">
               <a className="contact-button" href={`mailto:${contact.email}`}>
@@ -329,7 +372,7 @@ export default function Home() {
             <span className="brand-mark footer-mark">MV</span>
             <span className="brand-name">Marllon Vinícius</span>
           </a>
-          <p>Engenharia de Software • Desenvolvimento Front-end • Produto</p>
+          <p>Engenharia de Software • Desenvolvimento • Dados • Produto</p>
           <div className="footer-links">
             <a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
             <a href={github.profileUrl} target="_blank" rel="noreferrer">GitHub ↗</a>
