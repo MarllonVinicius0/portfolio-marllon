@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { portfolio } from "./data/portfolio";
+import HojeNoRUWarmup from "./components/HojeNoRUWarmup";
 
 const ArrowUpRight = () => <span aria-hidden="true">↗</span>;
 
@@ -20,6 +21,7 @@ export default function Home() {
 
   return (
     <main>
+      <HojeNoRUWarmup />
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Ir para o início">
           <span className="brand-mark">MV</span>
@@ -239,7 +241,7 @@ export default function Home() {
 
           <div className="github-grid">
             {github.projects.map((project) => (
-              <article className={`github-card${!project.repositoryUrl ? " github-card-featured" : ""}`} key={project.repository}>
+              <article className={`github-card${project.repository === "kellyanneestetica.com.br" ? " github-card-featured" : ""}`} key={project.repository}>
                 <div className="github-card-top">
                   <span className="repo-icon" aria-hidden="true">&lt;/&gt;</span>
                   <span>{project.repository}</span>
@@ -262,7 +264,7 @@ export default function Home() {
                   )}
                   {project.demoUrl ? (
                     <a href={project.demoUrl} target="_blank" rel="noreferrer">
-                      {project.repositoryUrl ? "Abrir projeto" : "Explorar site e agendamento"} <ArrowUpRight />
+                      {project.repository === "kellyanneestetica.com.br" ? "Explorar site e agendamento" : project.repository === "hoje-no-ru.vercel.app" ? "Abrir cardápio" : "Abrir projeto"} <ArrowUpRight />
                     </a>
                   ) : null}
                 </div>
