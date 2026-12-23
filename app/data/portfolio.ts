@@ -22,6 +22,17 @@ export const portfolio = {
   ],
   projects: [
     {
+      title: "Kelly Anne Estética — Agendamento online",
+      overline: "Projeto principal • Produto digital",
+      type: "Web & Negócios",
+      status: "Site publicado · Em evolução",
+      description:
+        "Desenvolvi um site para digitalizar o agendamento de um negócio de estética real. As clientes podem explorar os serviços, escolher data e horário, informar seus dados e encaminhar a confirmação pelo WhatsApp. A solução publicada é a base para uma futura plataforma replicável de gestão e agendamento para pequenos negócios.",
+      highlights: ["Fluxo de agendamento em quatro etapas", "Experiência web responsiva para clientes", "Próximos passos: arquitetura multiempresa, automações e indicadores de gestão"],
+      demoUrl: "https://www.kellyanneestetica.com.br",
+      tags: ["UX", "Responsividade", "Produto", "Agendamento", "WhatsApp"],
+    },
+    {
       title: "Aplicação gamificada para pessoas com Parkinson",
       overline: "TCC • Saúde digital",
       type: "Pesquisa & Produto",
@@ -38,21 +49,14 @@ export const portfolio = {
       type: "Desenvolvimento Web",
       status: "Projeto em equipe",
       description:
-        "Desenvolvimento de fluxos de autenticação, recuperação de senha e cardápios em uma plataforma multiempresa, com atenção a contratos de API, estados de interface, filtros, paginação e revisão de código.",
+        "Atuação como desenvolvedor front-end na equipe do MENNU, uma plataforma de gestão de unidades alimentares. Contribuí com fluxos de autenticação, recuperação de senha, cardápios e melhorias de interface, incluindo integração com APIs, filtros, paginação e tratamento de estados.",
       highlights: ["Trabalho em sprints", "Integração com APIs REST", "Melhorias de responsividade e experiência de uso"],
       demoUrl: null,
       tags: ["Next.js", "TypeScript", "React Query", "Chakra UI"],
-    },
-    {
-      title: "Kelly Anne Estética — Agendamento online",
-      overline: "Projeto independente • Produto digital",
-      type: "Web & Negócios",
-      status: "Site publicado · Em evolução",
-      description:
-        "Site profissional e experiência de agendamento para um negócio de estética. O cliente pode conhecer os serviços, selecionar a data e o horário, informar seus dados e encaminhar a confirmação pelo WhatsApp. O projeto é a base para explorar uma solução de gestão replicável para pequenos negócios.",
-      highlights: ["Fluxo de agendamento em quatro etapas", "Experiência web responsiva", "Aplicação para uma necessidade de negócio real"],
-      demoUrl: "https://www.kellyanneestetica.com.br",
-      tags: ["UX", "Responsividade", "Produto", "Agendamento", "WhatsApp"],
+      screenshots: [
+        { src: "/projects/mennu-dashboard.png", width: 1510, height: 317, alt: "Cartões de navegação dos módulos do MENNU", caption: "Visão dos módulos do produto — ambiente local, projeto em equipe." },
+        { src: "/projects/mennu-estoque.png", width: 1502, height: 375, alt: "Interface de estoque com campo de busca, tabela vazia e paginação", caption: "Estoque: busca, listagem e paginação, sem dados de usuários ou registros reais." },
+      ],
     },
     {
       title: "Automação editorial com inteligência artificial",
@@ -64,11 +68,30 @@ export const portfolio = {
       demoUrl: null,
       tags: ["ChatGPT", "Notion", "Automação", "Produção de conteúdo"],
     },
+    {
+      title: "Hoje no RU — cardápio universitário",
+      overline: "Projeto independente • Automação",
+      type: "Full-stack & Automação",
+      status: "Em desenvolvimento",
+      description: "Projeto para facilitar a consulta ao cardápio diário do Restaurante Universitário da UFC Russas. A proposta conecta coleta automatizada de dados, uma API e interfaces web e Telegram, com cache e tratamento de falhas na atualização.",
+      highlights: ["Coleta automatizada de informações", "API com FastAPI e integração com bot", "Estratégias de cache e tratamento de dados desatualizados"],
+      demoUrl: null,
+      tags: ["Python", "FastAPI", "BeautifulSoup", "Next.js", "Telegram"],
+    },
   ],
   github: {
     username: "MarllonVinicius0",
     profileUrl: "https://github.com/MarllonVinicius0",
     projects: [
+      {
+        repository: "kellyanneestetica.com.br",
+        title: "Kelly Anne Estética — Agendamento online",
+        type: "Produto em produção • Projeto independente",
+        description: "Explore o site real de um negócio de estética e o fluxo de escolha de serviço, data e horário. Este é o principal produto independente que estou evoluindo.",
+        tags: ["Agendamento", "UX", "Web", "WhatsApp"],
+        repositoryUrl: null,
+        demoUrl: "https://www.kellyanneestetica.com.br",
+      },
       {
         repository: "tokhistory",
         title: "TokHistory",
@@ -120,7 +143,7 @@ export const portfolio = {
       skills: ["HTML", "CSS", "Didática", "Comunicação"],
     },
     {
-      period: "abr — mai 2026",
+      period: "abr 2026 — atual",
       role: "Desenvolvedor Front-end • Estágio",
       organization: "BMO",
       description:

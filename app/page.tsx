@@ -177,6 +177,18 @@ export default function Home() {
                   )}
                 </div>
               </div>
+              {"screenshots" in project && project.screenshots && (
+                <div className="project-gallery" aria-label="Imagens do MENNU">
+                  {project.screenshots.map((shot) => (
+                    <figure key={shot.src}>
+                      <a href={shot.src} target="_blank" rel="noreferrer" aria-label={`Ampliar: ${shot.alt}`}>
+                        <Image src={shot.src} width={shot.width} height={shot.height} alt={shot.alt} sizes="(max-width: 980px) 90vw, 1050px" />
+                      </a>
+                      <figcaption>{shot.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              )}
               <ul className="tag-list" aria-label={`Tecnologias de ${project.title}`}>
                 {project.tags.map((tag) => (
                   <li key={tag}>{tag}</li>
@@ -189,7 +201,7 @@ export default function Home() {
         <div className="github-showcase" id="github">
           <div className="github-showcase-heading">
             <div>
-              <p className="section-kicker">Código aberto • GitHub</p>
+              <p className="section-kicker">Demonstrações e código • GitHub</p>
               <h2>Projetos que você pode abrir, testar e explorar.</h2>
             </div>
             <a
@@ -204,7 +216,7 @@ export default function Home() {
 
           <div className="github-grid">
             {github.projects.map((project) => (
-              <article className="github-card" key={project.repository}>
+              <article className={`github-card${!project.repositoryUrl ? " github-card-featured" : ""}`} key={project.repository}>
                 <div className="github-card-top">
                   <span className="repo-icon" aria-hidden="true">&lt;/&gt;</span>
                   <span>{project.repository}</span>
@@ -220,12 +232,14 @@ export default function Home() {
                   ))}
                 </ul>
                 <div className="repo-links">
-                  <a href={project.repositoryUrl} target="_blank" rel="noreferrer">
-                    Ver código <ArrowUpRight />
-                  </a>
+                  {project.repositoryUrl && (
+                    <a href={project.repositoryUrl} target="_blank" rel="noreferrer">
+                      Ver código <ArrowUpRight />
+                    </a>
+                  )}
                   {project.demoUrl ? (
                     <a href={project.demoUrl} target="_blank" rel="noreferrer">
-                      Abrir projeto <ArrowUpRight />
+                      {project.repositoryUrl ? "Abrir projeto" : "Explorar site e agendamento"} <ArrowUpRight />
                     </a>
                   ) : null}
                 </div>
