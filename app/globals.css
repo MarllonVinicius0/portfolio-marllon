@@ -1356,3 +1356,26 @@ a:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
 .github-card-featured .repo-links a { background: #fff; color: #182044; padding: 12px 17px; border-radius: 999px; font-size: 13px; }
 .github-card-featured .repo-links a:hover { background: #e3e7ff; }
 @media (max-width: 640px) { .project-gallery { gap: 14px; } .project-gallery figcaption { font-size: 11px; } }
+
+/* Galeria MENNU: acordeão nativo, acessível e responsivo. */
+.project-module-gallery { display: grid; min-width: 0; gap: 16px; }
+.module-gallery-heading h4 { font-size: clamp(20px, 2.3vw, 26px); letter-spacing: -.035em; margin: 0 0 6px; }
+.module-gallery-heading p { color: rgba(255,255,255,.78); font-size: 13px; line-height: 1.6; margin: 0; max-width: 650px; }
+.module-gallery-list { display: grid; gap: 8px; }
+.module-gallery-item { border: 1px solid rgba(255,255,255,.18); border-radius: 14px; background: rgba(15,17,34,.19); overflow: hidden; min-width: 0; }
+.module-gallery-item summary { display: flex; align-items: center; gap: 18px; padding: 15px 18px; list-style: none; cursor: pointer; transition: background 160ms ease; }
+.module-gallery-item summary::-webkit-details-marker { display: none; }
+.module-gallery-item summary:hover, .module-gallery-item[open] summary { background: rgba(255,255,255,.09); }
+.module-gallery-item summary:focus-visible { outline: 3px solid #fff; outline-offset: -4px; border-radius: 12px; }
+.module-gallery-title { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.module-gallery-title strong { font-size: 15px; font-weight: 700; }
+.module-gallery-title > span { font-size: 12px; line-height: 1.5; color: rgba(255,255,255,.78); }
+.module-gallery-count { font-size: 11px; font-weight: 600; white-space: nowrap; color: rgba(255,255,255,.84); }
+.module-gallery-chevron { flex: 0 0 9px; width: 9px; height: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); margin: -4px 3px 0 0; transition: transform 160ms ease; }
+.module-gallery-item[open] .module-gallery-chevron { transform: rotate(225deg); margin-top: 4px; }
+.module-gallery-images { padding: 16px; gap: 22px; border-top: 1px solid rgba(255,255,255,.12); }
+.module-gallery-images figcaption { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.module-shot-source { font-weight: 700; color: #fff; }
+.module-shot-source::after { content: " ·"; color: rgba(255,255,255,.7); }
+@media (max-width: 640px) { .module-gallery-item summary { padding: 12px; gap: 9px; } .module-gallery-title strong { font-size: 14px; } .module-gallery-title > span { font-size: 11px; } .module-gallery-count { font-size: 10px; } .module-gallery-images { padding: 10px; } }
+@media (prefers-reduced-motion: reduce) { .module-gallery-item summary, .module-gallery-chevron { transition: none; } }

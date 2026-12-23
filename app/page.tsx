@@ -177,17 +177,40 @@ export default function Home() {
                   )}
                 </div>
               </div>
-              {"screenshots" in project && project.screenshots && (
-                <div className="project-gallery" aria-label="Imagens do MENNU">
-                  {project.screenshots.map((shot) => (
-                    <figure key={shot.src}>
-                      <a href={shot.src} target="_blank" rel="noreferrer" aria-label={`Ampliar: ${shot.alt}`}>
-                        <Image src={shot.src} width={shot.width} height={shot.height} alt={shot.alt} sizes="(max-width: 980px) 90vw, 1050px" />
-                      </a>
-                      <figcaption>{shot.caption}</figcaption>
-                    </figure>
-                  ))}
-                </div>
+              {"gallery" in project && project.gallery && (
+                <section className="project-module-gallery" aria-label="Galeria de módulos do MENNU">
+                  <div className="module-gallery-heading">
+                    <h4>Explore as telas do MENNU</h4>
+                    <p>Abra um módulo para ver as imagens. Protótipos da equipe e capturas do sistema local estão identificados.</p>
+                  </div>
+                  <div className="module-gallery-list">
+                    {project.gallery.map((module) => (
+                      <details className="module-gallery-item" name="mennu-modules" key={module.title}>
+                        <summary>
+                          <span className="module-gallery-title">
+                            <strong>{module.title}</strong>
+                            <span>{module.description}</span>
+                          </span>
+                          <span className="module-gallery-count">{module.shots.length} {module.shots.length === 1 ? "imagem" : "imagens"}</span>
+                          <span className="module-gallery-chevron" aria-hidden="true"></span>
+                        </summary>
+                        <div className="project-gallery module-gallery-images">
+                          {module.shots.map((shot) => (
+                            <figure key={shot.src}>
+                              <a href={shot.src} target="_blank" rel="noreferrer" aria-label={`Ampliar: ${shot.alt}`}>
+                                <Image src={shot.src} width={shot.width} height={shot.height} alt={shot.alt} sizes="(max-width: 980px) 90vw, 1050px" loading="lazy" />
+                              </a>
+                              <figcaption>
+                                <span className="module-shot-source">{shot.source}</span>
+                                {shot.caption}
+                              </figcaption>
+                            </figure>
+                          ))}
+                        </div>
+                      </details>
+                    ))}
+                  </div>
+                </section>
               )}
               <ul className="tag-list" aria-label={`Tecnologias de ${project.title}`}>
                 {project.tags.map((tag) => (
