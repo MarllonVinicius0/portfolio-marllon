@@ -53,10 +53,101 @@ export const portfolio = {
       highlights: ["Trabalho em sprints", "Integração com APIs REST", "Melhorias de responsividade e experiência de uso"],
       demoUrl: null,
       tags: ["Next.js", "TypeScript", "React Query", "Chakra UI"],
-      screenshots: [
-        { src: "/projects/mennu-cardapios-figma.png", width: 1600, height: 900, alt: "Protótipo do módulo de cardápios com filtros, cartões e tabela", caption: "Cardápios — protótipo de interface da equipe no Figma, com dados ilustrativos." },
-        { src: "/projects/mennu-dashboard.png", width: 1510, height: 317, alt: "Cartões de navegação dos módulos do MENNU", caption: "Visão dos módulos do produto — ambiente local, projeto em equipe." },
-        { src: "/projects/mennu-estoque.png", width: 1502, height: 375, alt: "Interface de estoque com campo de busca, tabela vazia e paginação", caption: "Estoque: busca, listagem e paginação, sem dados de usuários ou registros reais." },
+      gallery: [
+        {
+          "title": "Visão geral",
+          "description": "Navegação e módulos disponíveis",
+          "shots": [
+            {
+              "src": "/projects/mennu-dashboard.png",
+              "width": 1510,
+              "height": 317,
+              "alt": "Cartões de navegação dos módulos do MENNU",
+              "caption": "Visão dos módulos do produto.",
+              "source": "Sistema local"
+            }
+          ]
+        },
+        {
+          "title": "Autenticação",
+          "description": "Login e recuperação de senha",
+          "shots": [
+            {
+              "src": "/projects/mennu-login.png",
+              "width": 1600,
+              "height": 900,
+              "alt": "Tela de login do MENNU com campos de e-mail e senha",
+              "caption": "Acesso à plataforma.",
+              "source": "Protótipo Figma"
+            },
+            {
+              "src": "/projects/mennu-recuperar-senha.png",
+              "width": 1600,
+              "height": 900,
+              "alt": "Tela de recuperação de senha por e-mail",
+              "caption": "Solicitação de link de recuperação de senha.",
+              "source": "Protótipo Figma"
+            }
+          ]
+        },
+        {
+          "title": "Cardápios",
+          "description": "Listagem, filtros e criação de cardápios",
+          "shots": [
+            {
+              "src": "/projects/mennu-cardapios-figma.png",
+              "width": 1600,
+              "height": 900,
+              "alt": "Protótipo do módulo de cardápios com filtros, cartões e tabela",
+              "caption": "Listagem e filtros de cardápios.",
+              "source": "Protótipo Figma"
+            },
+            {
+              "src": "/projects/mennu-novo-cardapio.png",
+              "width": 1600,
+              "height": 900,
+              "alt": "Formulário de novo cardápio com data, unidade, tipo e horários",
+              "caption": "Informações básicas para cadastrar um cardápio.",
+              "source": "Protótipo Figma"
+            }
+          ]
+        },
+        {
+          "title": "Estoque",
+          "description": "Itens, busca e gestão de insumos",
+          "shots": [
+            {
+              "src": "/projects/mennu-estoque-figma.png",
+              "width": 1600,
+              "height": 900,
+              "alt": "Protótipo de estoque com indicadores, pesquisa e lista de itens",
+              "caption": "Visão de estoque com dados ilustrativos.",
+              "source": "Protótipo Figma"
+            },
+            {
+              "src": "/projects/mennu-estoque.png",
+              "width": 1502,
+              "height": 375,
+              "alt": "Interface de estoque com campo de busca, tabela vazia e paginação",
+              "caption": "Busca, listagem e paginação, sem registros reais.",
+              "source": "Sistema local"
+            }
+          ]
+        },
+        {
+          "title": "Relatórios",
+          "description": "Indicadores de consumo e visualização de dados",
+          "shots": [
+            {
+              "src": "/projects/mennu-relatorios-graficos.png",
+              "width": 1600,
+              "height": 901,
+              "alt": "Protótipo de relatórios de cardápios com filtros e gráfico de consumo",
+              "caption": "Gráficos de consumo por tipo de refeição (dados ilustrativos).",
+              "source": "Protótipo Figma"
+            }
+          ]
+        }
       ],
     },
     {
