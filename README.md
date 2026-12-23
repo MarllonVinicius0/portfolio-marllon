@@ -1,7 +1,7 @@
 # Portfólio — Marllon Vinicius
 
-Portfólio profissional de Marllon Vinicius, estudante de Engenharia de Software
-na Universidade Federal do Ceará. O site apresenta projetos de desenvolvimento,
+Portfólio profissional de Marllon Vinicius, com formação em Engenharia de Software
+na Universidade Federal do Ceará. O site apresenta projetos de desenvolvimento, dados e automação, incluindo a solução de agendamentos da Kelly Anne Estética,
 experiências profissionais, formação, competências e o TCC sobre uma aplicação
 móvel gamificada para apoio à rotina terapêutica de pessoas com doença de
 Parkinson.
