@@ -13,9 +13,15 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Marllon Vinícius | Desenvolvedor de Software",
+  title: "Marllon Vinícius | Desenvolvimento de Software, Dados e Automação",
   description:
-    "Portfólio de Marllon Vinícius: projetos de desenvolvimento, experiência front-end e pesquisa em Engenharia de Software.",
+    "Portfólio de Marllon Vinícius, com formação em Engenharia de Software pela UFC, experiência em React e Next.js, projetos web reais, dados, automação e pesquisa aplicada.",
+  openGraph: {
+    title: "Marllon Vinícius | Portfólio profissional",
+    description: "Desenvolvimento de software, produtos digitais, dados e automação.",
+    type: "website",
+    locale: "pt_BR",
+  },
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

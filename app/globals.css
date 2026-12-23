@@ -1297,3 +1297,49 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Seção de atuação e evidências de projetos, com a paleta original. */
+.focus-section {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8px 32px 96px;
+  scroll-margin-top: 24px;
+}
+.focus-heading { margin-bottom: 32px; }
+.focus-heading .section-kicker { color: var(--blue-dark); }
+.focus-heading > p { color: var(--ink-soft); }
+.focus-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.focus-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  padding: 25px;
+}
+.focus-card h3 { font-size: clamp(21px, 2.1vw, 28px); line-height: 1.12; letter-spacing: -0.035em; margin: 0; }
+.focus-card p { color: var(--ink-soft); line-height: 1.65; font-size: 15px; margin: 15px 0 23px; }
+.focus-card .light-tag-list { margin-top: auto; }
+.project-4 { background: linear-gradient(130deg, #1f3a45, #28515a); }
+.project-details { min-width: 0; }
+.project-details > p { color: rgba(255, 255, 255, 0.88); font-size: 15px; line-height: 1.7; margin: 0; }
+.project-highlights { padding-left: 19px; margin: 18px 0 0; color: rgba(255, 255, 255, 0.86); font-size: 13px; line-height: 1.65; list-style: disc; }
+.project-demo-link { display: inline-flex; align-items: center; gap: 12px; background: var(--white); color: var(--ink); border-radius: 999px; font-size: 13px; font-weight: 800; padding: 12px 17px; margin-top: 20px; }
+.project-demo-link:hover { background: var(--mint); }
+.hero-actions { flex-wrap: wrap; gap: 18px 24px; }
+a:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
+.quick-facts span { font-size: 12px; line-height: 1.4; }
+@media (max-width: 980px) {
+  .focus-grid { grid-template-columns: 1fr; }
+  .site-header { grid-template-columns: 1fr auto; gap: 12px; }
+  .main-nav { display: flex; grid-column: 1 / -1; grid-row: 2; overflow-x: auto; justify-content: flex-start; max-width: 100%; }
+  .main-nav a { flex: 0 0 auto; }
+  .header-cta { grid-row: 1; grid-column: 2; }
+}
+@media (max-width: 640px) {
+  .focus-section { padding: 0 20px 64px; }
+  .focus-card { padding: 22px; }
+  .main-nav a { padding: 9px 12px; }
+  .project-card { min-height: auto; gap: 25px; }
+  .quick-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

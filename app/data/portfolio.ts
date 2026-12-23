@@ -6,23 +6,30 @@ export const portfolio = {
     name: "Marllon Vinícius",
     role: "Desenvolvedor de Software",
     photo: "/marllon-profile.png",
-    availability: "Aberto a oportunidades em desenvolvimento",
+    availability: "Disponível para oportunidades em tecnologia",
     introduction:
-      "Desenvolvedor front-end e estudante de Engenharia de Software na UFC, com experiência profissional em React, TypeScript e Next.js. Transformo requisitos e regras de negócio em interfaces responsivas, acessíveis e bem estruturadas.",
+      "Desenvolvedor de software com formação em Engenharia de Software pela UFC e experiência profissional em React, TypeScript e Next.js. Transformo problemas reais em produtos digitais, combinando desenvolvimento web, organização de processos e uma abordagem centrada nas pessoas.",
     quickFacts: [
       { value: "UFC", label: "Engenharia de Software" },
-      { value: "Front-end", label: "Foco profissional" },
-      { value: "RN ↔ CE", label: "Mossoró e Russas" },
+      { value: "10/10", label: "TCC aprovado" },
+      { value: "Brasil", label: "Remoto ou mudança a combinar" },
     ],
   },
+  focus: [
+    { title: "Desenvolvimento de software", description: "Experiência com interfaces responsivas, integração de APIs e desenvolvimento de aplicações web. Interesse em crescer em full-stack e engenharia de produtos digitais.", tags: ["React", "Next.js", "TypeScript", "APIs"] },
+    { title: "Dados e automação", description: "Experimentos com análise de dados, SQL e fluxos automatizados com IA para organizar informações e apoiar decisões.", tags: ["SQL", "Python", "IA aplicada", "Automação"] },
+    { title: "Produto e colaboração", description: "Pesquisa com usuários, documentação, ensino e comunicação para entender necessidades e entregar soluções úteis.", tags: ["Design Thinking", "UX", "Comunicação", "Git"] },
+  ],
   projects: [
     {
       title: "Aplicação gamificada para pessoas com Parkinson",
       overline: "TCC • Saúde digital",
       type: "Pesquisa & Produto",
-      status: "Em desenvolvimento",
+      status: "TCC aprovado · Nota 10",
       description:
-        "Concepção e prototipação de uma aplicação móvel para apoiar a rotina terapêutica de pessoas com Doença de Parkinson, reunindo adesão medicamentosa, exercícios, acessibilidade e acompanhamento do cuidador.",
+        "Concepção e prototipação de uma aplicação móvel para apoiar a rotina terapêutica de pessoas com Doença de Parkinson, reunindo adesão medicamentosa, exercícios, acessibilidade e acompanhamento do cuidador. A pesquisa contou com 41 participações elegíveis (38 pacientes e 3 cuidadores), que orientaram as decisões de prototipação.",
+      highlights: ["Pesquisa com usuários reais", "Requisitos fundamentados nos resultados", "Prototipação centrada na acessibilidade"],
+      demoUrl: null,
       tags: ["Design Thinking", "Gamificação", "Acessibilidade", "UX Research"],
     },
     {
@@ -31,17 +38,31 @@ export const portfolio = {
       type: "Desenvolvimento Web",
       status: "Projeto em equipe",
       description:
-        "Desenvolvimento de fluxos de autenticação, recuperação de senha, estoque e cardápios em uma plataforma multiempresa, com atenção a contratos de API, estados de interface e revisão de código.",
+        "Desenvolvimento de fluxos de autenticação, recuperação de senha e cardápios em uma plataforma multiempresa, com atenção a contratos de API, estados de interface, filtros, paginação e revisão de código.",
+      highlights: ["Trabalho em sprints", "Integração com APIs REST", "Melhorias de responsividade e experiência de uso"],
+      demoUrl: null,
       tags: ["Next.js", "TypeScript", "React Query", "Chakra UI"],
     },
     {
-      title: "Agendamento online para pequenos negócios",
+      title: "Kelly Anne Estética — Agendamento online",
       overline: "Projeto independente • Produto digital",
       type: "Web & Negócios",
-      status: "Em evolução",
+      status: "Site publicado · Em evolução",
       description:
-        "Experiência de agendamento responsiva pensada para negócios locais, acompanhada de levantamento de serviços, horários e uma proposta comercial clara para clientes com diferentes níveis de familiaridade digital.",
-      tags: ["UX", "Responsividade", "Produto", "Comunicação"],
+        "Site profissional e experiência de agendamento para um negócio de estética. O cliente pode conhecer os serviços, selecionar a data e o horário, informar seus dados e encaminhar a confirmação pelo WhatsApp. O projeto é a base para explorar uma solução de gestão replicável para pequenos negócios.",
+      highlights: ["Fluxo de agendamento em quatro etapas", "Experiência web responsiva", "Aplicação para uma necessidade de negócio real"],
+      demoUrl: "https://www.kellyanneestetica.com.br",
+      tags: ["UX", "Responsividade", "Produto", "Agendamento", "WhatsApp"],
+    },
+    {
+      title: "Automação editorial com inteligência artificial",
+      overline: "Café em Prod • Fluxo de conteúdo",
+      type: "Automação & IA",
+      status: "Projeto aplicado",
+      description: "Automação criada para apoiar a produção de um podcast diário de notícias de tecnologia: coleta informações de newsletters recebidas por e-mail e organiza um roteiro de gravação no Notion com apoio do ChatGPT.",
+      highlights: ["Organização de informações", "Automação de um processo recorrente", "Integração de ferramentas de produtividade"],
+      demoUrl: null,
+      tags: ["ChatGPT", "Notion", "Automação", "Produção de conteúdo"],
     },
   ],
   github: {
@@ -92,11 +113,18 @@ export const portfolio = {
   },
   experience: [
     {
-      period: "abr 2026 — atual",
+      period: "nov 2026",
+      role: "Ministrante • Desenvolvimento Web",
+      organization: "UFC Campus Russas / PET",
+      description: "Minicurso introdutório de HTML e CSS para ingressantes de Engenharia de Software e Ciência da Computação, ministrado em colaboração nos dias 5 e 6 de novembro.",
+      skills: ["HTML", "CSS", "Didática", "Comunicação"],
+    },
+    {
+      period: "abr — mai 2026",
       role: "Desenvolvedor Front-end • Estágio",
       organization: "BMO",
       description:
-        "Atuação no MENNU em sprints, pull requests e revisão de código, implementando autenticação, estoque, cardápios, filtros e tratamento de erros.",
+        "Atuação no MENNU em sprints, pull requests e revisão de código, implementando autenticação, recuperação de senha, cardápios, filtros e tratamento de erros.",
       skills: ["Next.js", "React", "TypeScript", "APIs REST"],
     },
     {
@@ -147,6 +175,9 @@ export const portfolio = {
     "Documentação técnica",
     "Trabalho em equipe",
     "Aprendizado contínuo",
+    "Organização de processos",
+    "Comunicação e colaboração",
+    "Pesquisa com usuários",
   ],
   technologies: [
     "React",
@@ -165,6 +196,9 @@ export const portfolio = {
     "C#",
     ".NET",
     "MongoDB",
+    "PostgreSQL",
+    "SQL",
+    "Prisma",
     "APIs REST",
     "Git",
     "GitHub",
@@ -175,7 +209,7 @@ export const portfolio = {
     {
       institution: "Universidade Federal do Ceará (UFC)",
       course: "Bacharelado em Engenharia de Software",
-      period: "2022 — jan 2027",
+      period: "2022 — jan 2027 (previsão de conclusão formal)",
     },
     {
       institution: "Instituto Federal do Pará (IFPA)",
@@ -183,6 +217,7 @@ export const portfolio = {
       period: "2019 — 2022",
     },
   ],
+  learning: ["Arquitetura SaaS multiempresa", "IA e agentes", "Dashboards e análise de dados", "Segurança e infraestrutura"],
   languages: ["Inglês intermediário", "Espanhol intermediário"],
   contact: {
     email: "marllonvinicius.dev@gmail.com",
