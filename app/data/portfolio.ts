@@ -54,6 +54,7 @@ export const portfolio = {
       demoUrl: null,
       tags: ["Next.js", "TypeScript", "React Query", "Chakra UI"],
       screenshots: [
+        { src: "/projects/mennu-cardapios-figma.png", width: 1600, height: 900, alt: "Protótipo do módulo de cardápios com filtros, cartões e tabela", caption: "Cardápios — protótipo de interface da equipe no Figma, com dados ilustrativos." },
         { src: "/projects/mennu-dashboard.png", width: 1510, height: 317, alt: "Cartões de navegação dos módulos do MENNU", caption: "Visão dos módulos do produto — ambiente local, projeto em equipe." },
         { src: "/projects/mennu-estoque.png", width: 1502, height: 375, alt: "Interface de estoque com campo de busca, tabela vazia e paginação", caption: "Estoque: busca, listagem e paginação, sem dados de usuários ou registros reais." },
       ],
